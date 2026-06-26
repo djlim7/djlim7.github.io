@@ -432,6 +432,8 @@ img {
   width: 120px;
   height: 120px;
   border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
   justify-self: center;
   margin-bottom: var(--mb-1);
 }
@@ -604,6 +606,50 @@ img {
 
 .education__year {
   font-size: var(--smaller-font-size);
+}
+
+.education__description,
+.experience__description {
+  font-size: var(--small-font-size);
+  line-height: 1.5;
+  margin-top: .25rem;
+}
+
+ul.experience__description {
+  padding-left: 1.1rem;
+  list-style: disc;
+}
+
+ul.experience__description li {
+  margin-bottom: .25rem;
+}
+
+.skills__category {
+  font-weight: 600;
+  color: var(--title-color);
+  margin-bottom: var(--mb-2);
+}
+
+/*========== AWARDS ==========*/
+.awards__content {
+  margin-bottom: var(--mb-2);
+}
+
+.awards__title {
+  font-size: var(--h3-font-size);
+  margin-bottom: var(--mb-1);
+}
+
+.awards__subtitle {
+  display: block;
+  font-size: var(--small-font-size);
+  color: var(--title-color);
+}
+
+.awards__year {
+  display: block;
+  font-size: var(--smaller-font-size);
+  color: var(--text-color-light);
 }
 
 /*========== SKILLS AND LANGUAGES ==========*/

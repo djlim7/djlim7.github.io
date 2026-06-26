@@ -77,18 +77,4 @@ document.addEventListener("DOMContentLoaded", () => {
     localStorage.setItem("selected-theme", currentTheme());
     localStorage.setItem("selected-icon", currentIcon());
   });
-
-  document.getElementById("download-button").addEventListener("click", () => {
-    const cvUrl = "/assets/CV.pdf";
-
-    window.open(cvUrl, "_blank");
-
-    const link = document.createElement("a");
-    link.href = cvUrl;
-    link.download = "CV.pdf";
-
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-  });
 });
